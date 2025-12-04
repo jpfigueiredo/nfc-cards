@@ -1,0 +1,8 @@
+html,body,#__next { height:100% }
+body { margin:0; font-family:Inter,system-ui,Arial; background:#f3f4f6; color:#111 }
+.container{max-width:980px;margin:32px auto;padding:16px}
+.card{background:white;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.08);padding:18px}
+.btn{background:#0ea5a4;color:white;border:none;padding:8px 12px;border-radius:8px;cursor:pointer}
+.muted{color:#6b7280;font-size:14px}
+.input, textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e5e7eb;margin-top:8px}
+.status{margin-top:8px;color:green}
